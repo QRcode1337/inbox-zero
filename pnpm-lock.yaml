@@ -393,10 +393,10 @@ importers:
         version: 2.2.3
       linkify-react:
         specifier: 4.3.1
-        version: 4.3.1(linkifyjs@4.3.1)(react@19.1.0)
+        version: 4.3.1(linkifyjs@4.3.2)(react@19.1.0)
       linkifyjs:
-        specifier: 4.3.1
-        version: 4.3.1
+        specifier: 4.3.2
+        version: 4.3.2
       lodash:
         specifier: 4.17.21
         version: 4.17.21
@@ -7678,8 +7678,8 @@ packages:
       linkifyjs: ^4.0.0
       react: '>= 15.0.0'
 
-  linkifyjs@4.3.1:
-    resolution: {integrity: sha512-DRSlB9DKVW04c4SUdGvKK5FR6be45lTU9M76JnngqPeeGDqPwYc0zdUErtsNVMtxPXgUWV4HbXbnC4sNyBxkYg==}
+  linkifyjs@4.3.2:
+    resolution: {integrity: sha512-NT1CJtq3hHIreOianA8aSXn6Cw0JzYOuDQbOrSPe7gqFnCpKP++MQe3ODgO3oh2GJFORkAAdqredOa60z63GbA==}
 
   lint-staged@15.5.1:
     resolution: {integrity: sha512-6m7u8mue4Xn6wK6gZvSCQwBvMBR36xfY24nF5bMTf2MHDYG6S3yhJuOgdYVw99hsjyDt2d4z168b3naI8+NWtQ==}
@@ -19142,12 +19142,12 @@ snapshots:
     dependencies:
       uc.micro: 2.1.0
 
-  linkify-react@4.3.1(linkifyjs@4.3.1)(react@19.1.0):
+  linkify-react@4.3.1(linkifyjs@4.3.2)(react@19.1.0):
     dependencies:
-      linkifyjs: 4.3.1
+      linkifyjs: 4.3.2
       react: 19.1.0
 
-  linkifyjs@4.3.1: {}
+  linkifyjs@4.3.2: {}
 
   lint-staged@15.5.1:
     dependencies:
